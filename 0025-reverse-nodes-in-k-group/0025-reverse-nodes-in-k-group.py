@@ -12,9 +12,8 @@ class Solution:
         while curr is not None:
             n+=1
             curr=curr.next
-        if n<k:
-            return head
-            
+        if n<k:#age len badi hai to ase hi return kardo
+            return head     
         curr=head
         prev=None
         for i in range(k):
@@ -22,12 +21,10 @@ class Solution:
             curr.next=prev
             prev=curr
             curr=forward
-            
-
-        ans=self.reverseKGroup(curr,k)
-        head.next=ans
-
-        return prev
+        ans=self.reverseKGroup(curr,k) #recursion se ans ayega pura function call hoga
+        head.next=ans #join kiya hai jo recursion ne ans diya hia
+                                                                
+        return prev#head hai is par hi curr hai
         
 
 
