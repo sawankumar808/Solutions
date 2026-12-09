@@ -18,7 +18,7 @@ class Solution:
         return maxArea
 
     def getMaxArea(self, heights):
-        n=len(heights)
+        n=len(heights)                                 
 
         prev=[-1]*n
         nxt=[n]*n
