@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/sawankumar808/Solutions/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/sawankumar808/Solutions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/sawankumar808/Solutions/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/sawankumar808/Solutions/tree/master/0204-count-primes) |
 | [0215-kth-largest-element-in-an-array](https://github.com/sawankumar808/Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/sawankumar808/Solutions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/sawankumar808/Solutions/tree/master/0219-contains-duplicate-ii) |
@@ -153,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/sawankumar808/Solutions/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/sawankumar808/Solutions/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/sawankumar808/Solutions/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/sawankumar808/Solutions/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/sawankumar808/Solutions/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/sawankumar808/Solutions/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/sawankumar808/Solutions/tree/master/0509-fibonacci-number) |
@@ -457,4 +459,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/sawankumar808/Solutions/tree/master/0239-sliding-window-maximum) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/sawankumar808/Solutions/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/sawankumar808/Solutions/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/sawankumar808/Solutions/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/sawankumar808/Solutions/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/sawankumar808/Solutions/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
