@@ -170,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1903-largest-odd-number-in-string](https://github.com/sawankumar808/Solutions/tree/master/1903-largest-odd-number-in-string) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/sawankumar808/Solutions/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 | [2965-find-missing-and-repeated-values](https://github.com/sawankumar808/Solutions/tree/master/2965-find-missing-and-repeated-values) |
+| [3178-find-the-child-who-has-the-ball-after-k-seconds](https://github.com/sawankumar808/Solutions/tree/master/3178-find-the-child-who-has-the-ball-after-k-seconds) |
 ## Linked List
 |  |
 | ------- |
@@ -428,6 +429,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0735-asteroid-collision](https://github.com/sawankumar808/Solutions/tree/master/0735-asteroid-collision) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/sawankumar808/Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/sawankumar808/Solutions/tree/master/2181-merge-nodes-in-between-zeros) |
+| [3178-find-the-child-who-has-the-ball-after-k-seconds](https://github.com/sawankumar808/Solutions/tree/master/3178-find-the-child-who-has-the-ball-after-k-seconds) |
 ## Depth-First Search
 |  |
 | ------- |
